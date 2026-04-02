@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程详情 - 智学在线</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .course-detail {
+            padding: 4rem 0;
+        }
+        
+        .course-detail-header {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+        
+        .course-detail-image {
+            height: 350px;
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            border-radius: var(--radius);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8rem;
+            color: white;
+        }
+        
+        .course-detail-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+        
+        .course-detail-meta {
+            display: flex;
+            gap: 2rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .course-detail-meta span {
+            color: var(--text-light);
+            font-size: 1rem;
+        }
+        
+        .course-detail-price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 2rem;
+        }
+        
+        .course-detail-description {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 2rem;
+        }
+        
+        .course-detail-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+        
+        .course-detail-features li {
+            padding: 0.75rem 0;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .course-detail-features li::before {
+            content: "✓";
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+        
+        .course-detail-content {
+            background: var(--bg-white);
+            padding: 3rem;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+        
+        .course-detail-content h2 {
+            font-size: 1.75rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+        
+        .course-detail-content h3 {
+            font-size: 1.25rem;
+            margin: 1.5rem 0 0.75rem;
+            color: var(--text-dark);
+        }
+        
+        .course-detail-content p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+        
+        .course-detail-content ul {
+            margin-left: 1.5rem;
+            color: var(--text-light);
+            line-height: 1.8;
+        }
+        
+        .course-detail-content li {
+            margin-bottom: 0.5rem;
+        }
+        
+        @media (max-width: 768px) {
+            .course-detail-header {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .course-detail-image {
+                height: 250px;
+            }
+            
+            .course-detail-info h1 {
+                font-size: 1.75rem;
+            }
+            
+            .course-detail-price {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo">智学在线</a>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="courses.html">课程</a></li>
+                    <li><a href="index.html#features">特色</a></li>
+                    <li><a href="index.html#about">关于</a></li>
+                </ul>
+                <a href="courses.html" class="btn btn-primary">返回课程</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="course-detail">
+        <div class="container">
+            <div class="course-detail-header">
+                <div class="course-detail-image">💻</div>
+                <div class="course-detail-info">
+                    <span class="course-category">编程开发</span>
+                    <h1>Python 全栈开发</h1>
+                    <div class="course-detail-meta">
+                        <span>📖 48 课时</span>
+                        <span>⏱️ 约 24 小时</span>
+                        <span>👥 1,234 学员</span>
+                        <span>⭐ 4.9 分</span>
+                    </div>
+                    <div class="course-detail-price">¥299</div>
+                    <p class="course-detail-description">
+                        本课程从零开始，系统讲解 Python 编程语言的核心概念和实战技巧。通过丰富的项目案例，帮助你快速掌握 Python 全栈开发技能，成为一名合格的 Python 开发工程师。
+                    </p>
+                    <ul class="course-detail-features">
+                        <li>零基础入门，循序渐进</li>
+                        <li>实战项目驱动学习</li>
+                        <li>专业讲师在线答疑</li>
+                        <li>终身免费更新</li>
+                        <li>学习证书认证</li>
+                    </ul>
+                    <div style="display: flex; gap: 1rem;">
+                        <a href="#" class="btn btn-primary">立即购买</a>
+                        <a href="#" class="btn btn-secondary">试看课程</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="course-detail-content">
+                <h2>课程介绍</h2>
+                <p>
+                    Python 是当今最受欢迎的编程语言之一，广泛应用于 Web 开发、数据分析、人工智能、自动化等领域。本课程将带你从 Python 基础语法开始，逐步深入到高级应用和项目实战。
+                </p>
+                
+                <h3>课程大纲</h3>
+                <p>本课程分为以下几个模块：</p>
+                <ul>
+                    <li><strong>模块一：Python 基础</strong> - 变量、数据类型、控制流程、函数等核心概念</li>
+                    <li><strong>模块二：面向对象编程</strong> - 类、对象、继承、多态等 OOP 概念</li>
+                    <li><strong>模块三：Web 开发</strong> - Flask/Django 框架，构建完整的 Web 应用</li>
+                    <li><strong>模块四：数据库操作</strong> - MySQL、MongoDB 数据库的使用</li>
+                    <li><strong>模块五：项目实战</strong> - 电商网站、博客系统等实战项目</li>
+                </ul>
+                
+                <h3>适合人群</h3>
+                <ul>
+                    <li>编程零基础，想入门 Python 的初学者</li>
+                    <li>有一定编程基础，想学习 Python 的开发者</li>
+                    <li>希望转行成为 Python 开发工程师的职场人士</li>
+                    <li>学生或爱好者，想学习一门实用的编程语言</li>
+                </ul>
+                
+                <h3>学习收获</h3>
+                <p>
+                    完成本课程后，你将能够：
+                </p>
+                <ul>
+                    <li>熟练掌握 Python 编程语言的核心语法和特性</li>
+                    <li>能够独立开发 Web 应用程序</li>
+                    <li>掌握数据库设计和操作技能</li>
+                    <li>具备解决实际编程问题的能力</li>
+                    <li>获得项目实战经验，提升就业竞争力</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>智学在线</h3>
+                    <p style="margin-top: 0.5rem; color: #9ca3af;">让学习更简单，让成长更高效</p>
+                </div>
+                <div class="footer-links">
+                    <a href="index.html">首页</a>
+                    <a href="courses.html">课程</a>
+                    <a href="index.html#features">特色</a>
+                    <a href="index.html#about">关于</a>
+                </div>
+            </div>
+            <p class="copyright">© 2024 智学在线. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
